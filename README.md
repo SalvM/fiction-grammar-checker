@@ -24,7 +24,7 @@ When a construction could be a slip or a choice, the skill **asks, it doesn't re
 4. **Awkward Expressions** — only what genuinely confuses the reader (dangling participles, lost pronouns, tangled sentences); passive voice, fragments, and split infinitives are left alone
 5. **Narrative Style and Consistency** — POV slips, tense consistency, character voice drift, dialogue attribution, thought-rendering conventions
 
-Every report ends with an overall summary and the fully corrected text, with each untouched borderline case explained in a **Voice Note**.
+Every report ends with an overall summary, with each untouched borderline case explained in a **Voice Note**.
 
 ## Usage
 
