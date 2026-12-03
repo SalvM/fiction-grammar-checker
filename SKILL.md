@@ -128,8 +128,8 @@ Issues by category:
 Patterns noted but not "fixed" (author to review): [count]
 ```
 
-### 5. Corrected Text
-Provide the fully corrected version of the text with all fixes applied. Do not alter anything that was flagged in a "Voice Note" or left deliberately unchanged.
+### 5. Do Not Reproduce the Text
+The author applies the fixes. Deliver only the issue lists above — never the full corrected chapter or manuscript.
 
 ## Scanning Guidelines
 
@@ -400,7 +400,4 @@ Patterns noted but not "fixed" (author to review): 3
 - Narrator's use of "very" (23 instances) — possible tic
 - Sal's dialect (consistent — no action needed, noted for record)
 - Em-dash vs. en-dash: currently mixed in narration; pick one
-
-===== Corrected Text =====
-[Full corrected version of the text, with all genuine fixes applied and all voice choices preserved]
 ```
