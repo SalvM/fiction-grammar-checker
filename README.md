@@ -44,4 +44,4 @@ MIT. Based on [minhuw/claude-writer](https://github.com/minhuw/claude-writer) (M
 
 ---
 
-*An Italian version of this skill lives in the companion repository (`fiction-grammar-checker-it`).*
+*An Italian version of this skill lives in the companion repository [fiction-grammar-checker-it](https://github.com/SalvM/fiction-grammar-checker-it).*
